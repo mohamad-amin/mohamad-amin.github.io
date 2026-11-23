@@ -1,5 +1,14 @@
 main:
 
+  - title: "Toner: Improving Muon and AdamW with Input Geometry"
+    authors: "Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li"
+    conference: "Research blog, 2026."
+    conference_short: "Blog 2026"
+    blog: "/blog/toner/"
+    code: "https://github.com/mohamad-amin/Toner"
+    bibtex: "/blog/toner/#citation"
+    image: "./assets/img/mohamadi2026toner.png"
+
   - title: "Honesty over Accuracy: Trustworthy Language Models Through Reinforced Hesitation"
     authors: "Mohamad Amin Mohamadi, Tianhao Wang, Zhiyuan Li"
     conference: "ArXiv, 2025."
